@@ -1,0 +1,4 @@
+.DS_Store
+# Built by build.sh
+Trivia Night.app/
+*.zip

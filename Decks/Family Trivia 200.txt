@@ -1,0 +1,201 @@
+# Family trivia, 200 cards. One card per line: question;answer
+Who received the first U.S. patent for the telephone?;Alexander Graham Bell
+In what year did the first New Year's Eve ball drop take place in Times Square?;1907
+In which city would you find the Golden Gate Bridge?;San Francisco
+What city does Batman protect?;Gotham City
+Who was the first person to walk on the moon?;Neil Armstrong
+What was the last name of the brothers who flew the first successful powered airplane?;Wright
+Who played Forrest Gump?;Tom Hanks
+In the movie Elf, Buddy says the four main food groups are candy, candy canes, candy corns, and what?;Syrup
+Which bear eats almost nothing but bamboo?;The giant panda
+What plant do monarch butterfly caterpillars eat?;Milkweed
+Which planet is the hottest in our solar system?;Venus
+In A Christmas Carol, what is the name of Scrooge's dead business partner?;Jacob Marley
+What is the official language of Brazil?;Portuguese
+Which U.S. state is nicknamed the Sunshine State?;Florida
+Who painted the Mona Lisa?;Leonardo da Vinci
+What vegetable is used to make sauerkraut?;Cabbage
+Which swimmer has won more Olympic gold medals than any other athlete?;Michael Phelps
+What do we call the scientific study of weather?;Meteorology
+What trophy is awarded to the champions of the National Hockey League?;The Stanley Cup
+How many days are in a leap year?;366
+How many moons does Mars have?;Two
+From which country did the United States buy Alaska in 1867?;Russia
+What is the smallest country in the world?;Vatican City
+Which month is named after Janus, the Roman god of doorways and beginnings?;January
+Who was the first woman to fly solo across the Atlantic Ocean?;Amelia Earhart
+Which U.S. state is made up entirely of islands?;Hawaii
+Which Pacific island nation is the first country to reach the New Year?;Kiribati
+How many stripes are on the American flag?;Thirteen
+Who was the first woman to serve on the U.S. Supreme Court?;Sandra Day O'Connor
+In the Super Mario games, what is the name of Mario's brother?;Luigi
+Which state grows the most potatoes in America?;Idaho
+Whose arrest for refusing to give up a bus seat sparked the Montgomery bus boycott in 1955?;Rosa Parks
+What color do you get when you mix blue and yellow paint?;Green
+Which California city hosts the Rose Parade on New Year's Day?;Pasadena
+Which black and white animal is famous for spraying a terrible smell?;The skunk
+Which country gave the Statue of Liberty to the United States?;France
+Which chess piece can only move diagonally?;The bishop
+How many rings are on the Olympic flag?;Five
+What fruit is dried to make raisins?;Grapes
+Who painted The Starry Night?;Vincent van Gogh
+What is the name of the cowboy in Toy Story?;Woody
+What is the longest river in the United States?;The Missouri River
+Which wall, dividing a German city, came down in 1989?;The Berlin Wall
+Who invented basketball?;James Naismith
+Which explorer partnered with Meriwether Lewis on the famous journey west?;William Clark
+Which plant are people traditionally supposed to kiss under at Christmas?;Mistletoe
+Which tree's sap is boiled down to make the classic pancake syrup from Vermont?;The maple tree
+What is the hardest natural material on Earth?;Diamond
+In The Incredibles, what is the name of the baby?;Jack-Jack
+What is a group of lions called?;A pride
+How many chambers does the human heart have?;Four
+What is the name of our galaxy?;The Milky Way
+What is the most expensive property in the classic American version of Monopoly?;Boardwalk
+How many March sisters are there in Little Women?;Four
+What is the name of the Grinch's dog?;Max
+How many cards are in a standard deck, not counting jokers?;52
+How many squares are on a chessboard?;64
+Whose recording of White Christmas is the best-selling single of all time?;Bing Crosby
+What is the fear of spiders called?;Arachnophobia
+At what temperature does water freeze, in degrees Fahrenheit?;32 degrees
+What is the largest rodent in the world?;The capybara
+What English city did the Beatles come from?;Liverpool
+Who directed Jurassic Park?;Steven Spielberg
+Whose face is on the one hundred dollar bill?;Benjamin Franklin
+How many degrees do the angles of a triangle add up to?;180
+Who wrote the words to The Star-Spangled Banner?;Francis Scott Key
+The poinsettia, a popular Christmas plant, is native to Central America and which North American country?;Mexico
+Black Panther is the king of which fictional country?;Wakanda
+In what year did World War Two end?;1945
+What is Superman's everyday name on Earth?;Clark Kent
+In which city does Rocky Balboa live and train?;Philadelphia
+What is the name of the snowman in Frozen?;Olaf
+How many humps does a dromedary camel have?;One
+Which Native American woman traveled with the Lewis and Clark expedition and helped as an interpreter?;Sacagawea
+Who wrote The Adventures of Tom Sawyer?;Mark Twain
+What is a baby kangaroo called?;A joey
+What was the name of the ship that carried the Pilgrims to America in 1620?;The Mayflower
+What is a baby frog called when it still lives in water and has a tail?;A tadpole
+In Peter Pan, what animal swallowed Captain Hook's hand?;A crocodile
+What fruit becomes a prune when it is dried?;A plum
+Which animal builds dams and lodges out of branches and mud?;The beaver
+Which planet is known as the Red Planet?;Mars
+How many bones are in a typical adult human body?;206
+Who escaped slavery and became the most famous conductor on the Underground Railroad?;Harriet Tubman
+What is the largest animal ever known to have lived?;The blue whale
+In what town do the Simpsons live?;Springfield
+Which bird appears on the Great Seal of the United States?;The bald eagle
+Who is the only U.S. president to have been elected four times?;Franklin D. Roosevelt
+Which planet is closest to the sun?;Mercury
+Which company did Steve Jobs and Steve Wozniak start in 1976?;Apple
+Which American city is famous for deep-dish pizza?;Chicago
+Who discovered penicillin in 1928?;Alexander Fleming
+What green pigment do plants use to absorb sunlight?;Chlorophyll
+Who is known as the Queen of Soul?;Aretha Franklin
+What is the name of the town in the movie It's a Wonderful Life?;Bedford Falls
+Which country sends London a giant Christmas tree for Trafalgar Square every year?;Norway
+Lincoln is the capital of which state?;Nebraska
+In which country is the Taj Mahal?;India
+What is a perfect score in ten-pin bowling?;300
+Which volcano destroyed the Roman city of Pompeii?;Mount Vesuvius
+Who wrote Romeo and Juliet?;William Shakespeare
+Which state does Dorothy come from in The Wizard of Oz?;Kansas
+How many keys are on a standard piano?;88
+How many players does a baseball team have on the field while playing defense?;Nine
+What shape is a DNA molecule?;A double helix
+How many sides does a stop sign have?;Eight
+Who developed the theory of relativity?;Albert Einstein
+Which imaginary line divides the Earth into the Northern and Southern Hemispheres?;The equator
+What was the first artificial satellite to orbit the Earth?;Sputnik One
+The tomb of which young Egyptian king was discovered in 1922?;Tutankhamun, or King Tut
+About how many minutes does sunlight take to reach Earth?;About eight minutes
+In which state is Mount Rushmore?;South Dakota
+What is the longest bone in the human body?;The femur, or thigh bone
+Which Taylor Swift album is named after the year she was born?;1989
+What candy does Elliott use to lure E.T.?;Reese's Pieces
+Which part of the eye is the colored ring around the pupil?;The iris
+How many members are in the U.S. Senate?;One hundred
+Who created the musical Hamilton and played the title role on Broadway?;Lin-Manuel Miranda
+Which coach is the Super Bowl trophy named after?;Vince Lombardi
+Which Scottish poet is credited with the words to Auld Lang Syne?;Robert Burns
+What is the name of Dorothy's dog in The Wizard of Oz?;Toto
+Who recorded the album Thriller?;Michael Jackson
+Who wrote The Cat in the Hat?;Dr. Seuss
+Kimchi is a traditional side dish from which country?;Korea
+In which city is the Kentucky Derby held?;Louisville
+What is the smallest U.S. state by area?;Rhode Island
+Who was the main author of the Declaration of Independence?;Thomas Jefferson
+What is the world's most expensive spice by weight?;Saffron
+Who is the king of the gods in Greek mythology?;Zeus
+In Spain, how many grapes do people traditionally eat at midnight on New Year's Eve?;Twelve
+What is the deepest lake in the United States?;Crater Lake
+Who is the Norse god of thunder?;Thor
+Who wrote To Kill a Mockingbird?;Harper Lee
+What animal is Indiana Jones terrified of?;Snakes
+What is the first letter of the Greek alphabet?;Alpha
+What kind of fish is Nemo?;A clownfish
+What number does the Roman numeral L stand for?;Fifty
+What is the largest organ of the human body?;The skin
+What kind of car is the time machine in Back to the Future?;A DeLorean
+How many points is a touchdown worth in football, before the extra point?;Six
+How many holes are in a full round of golf?;Eighteen
+What is the name of the town where SpongeBob SquarePants lives?;Bikini Bottom
+Who wrote The Lion, the Witch and the Wardrobe?;C. S. Lewis
+The Acropolis and the Parthenon overlook which city?;Athens
+What is the name of Simba's father in The Lion King?;Mufasa
+In Charlotte's Web, what kind of animal is Wilbur?;A pig
+What is a baby swan called?;A cygnet
+What is the capital of Texas?;Austin
+Which nut is used to make marzipan?;Almonds
+What vegetable are most American pickles made from?;Cucumbers
+What is the largest living bird?;The ostrich
+How many hearts does an octopus have?;Three
+In the first Home Alone movie, which city is Kevin's family flying to for Christmas?;Paris
+Who was the first woman to win a Nobel Prize?;Marie Curie
+What is the last name of Sherlock Holmes's friend and partner, a doctor?;Watson
+What is the smallest of the seven continents?;Australia
+What living ingredient makes bread dough rise?;Yeast
+What jersey number is retired across Major League Baseball in honor of Jackie Robinson?;42
+Which gas makes up most of the Earth's atmosphere?;Nitrogen
+What is the name of the coffee shop in Friends?;Central Perk
+What is the currency of Japan?;The yen
+Which is the only U.S. state that borders exactly one other state?;Maine
+What is the fastest land animal?;The cheetah
+What is the largest U.S. state by area?;Alaska
+In which Paris museum does the Mona Lisa hang?;The Louvre
+Which famous bear says, Only you can prevent wildfires?;Smokey Bear
+Which egg-laying mammal has a bill like a duck?;The platypus
+What is the only mammal capable of true flight?;The bat
+How many legs does a spider have?;Eight
+Which gas do plants take in from the air during photosynthesis?;Carbon dioxide
+How many legs does an insect have?;Six
+Who was the first American woman in space?;Sally Ride
+Which vitamin does your skin make when it is exposed to sunlight?;Vitamin D
+Which sport is played at Wimbledon?;Tennis
+What type of Pokemon is Pikachu?;Electric
+Rudolph the Red-Nosed Reindeer was created in 1939 for which department store chain?;Montgomery Ward
+In which American city was Coca-Cola invented?;Atlanta
+Which river carved the Grand Canyon?;The Colorado River
+Which metal is liquid at room temperature and was once common in thermometers?;Mercury
+In which country would you find the ancient city of Machu Picchu?;Peru
+What is the capital of Canada?;Ottawa
+Which singer is known as the King of Rock and Roll?;Elvis Presley
+In the song The Twelve Days of Christmas, what gift arrives on the fifth day?;Five gold rings
+Who was the second president of the United States?;John Adams
+What is tofu made from?;Soybeans
+How many golden tickets does Willy Wonka hide in his chocolate bars?;Five
+In Star Wars, who is Luke Skywalker's father?;Darth Vader, also known as Anakin Skywalker
+What is the name of Fred and Wilma Flintstone's daughter?;Pebbles
+What is the name of the whale-hunting captain in Moby-Dick?;Captain Ahab
+What legume is the main ingredient in hummus?;Chickpeas
+What is the name of the school Harry Potter attends?;Hogwarts
+How many strings does a standard guitar have?;Six
+What is the name of the gloomy donkey in Winnie-the-Pooh?;Eeyore
+What are the first ten amendments to the U.S. Constitution called?;The Bill of Rights
+Which of the five Great Lakes lies entirely within the United States?;Lake Michigan
+Which composer kept writing masterpieces after he lost his hearing, including his Ninth Symphony?;Ludwig van Beethoven
+What was Walt Disney's first full-length animated movie?;Snow White and the Seven Dwarfs
+What kind of creature is Shrek?;An ogre
+What is molten rock called once it reaches the Earth's surface?;Lava
+What is the largest island in the world?;Greenland

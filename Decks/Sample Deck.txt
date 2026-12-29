@@ -1,0 +1,13 @@
+# Lines starting with # are ignored. One card per line: question;answer
+What is the largest planet in our solar system?;Jupiter
+How many strings does a standard violin have?;Four
+What is the capital of Australia?;Canberra
+Which chemical element has the symbol Au?;Gold
+In which city would you find the Trevi Fountain?;Rome
+Who wrote Pride and Prejudice?;Jane Austen
+What is the tallest animal in the world?;The giraffe
+How many sides does a hexagon have?;Six
+Which ocean is the largest?;The Pacific Ocean
+What is the main ingredient in guacamole?;Avocado
+Which artist painted the ceiling of the Sistine Chapel?;Michelangelo
+Finish the proverb: The early bird catches the ____.;Worm
